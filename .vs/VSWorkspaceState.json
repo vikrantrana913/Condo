@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CondoDll",
+    "\\CondoDll\\DataAccess",
+    "\\CondoEntity",
+    "\\CondoManagementSystem",
+    "\\CondoManagementSystem\\Controllers",
+    "\\CondoManagementSystem\\Views",
+    "\\CondoManagementSystem\\Views\\Admin",
+    "\\CondoManagementSystem\\Views\\Home",
+    "\\CondoManagementSystem\\Views\\SuperAdmin"
+  ],
+  "SelectedNode": "\\CondoDll\\DataAccess\\AdminADO.cs",
+  "PreviewInSolutionExplorer": false
+}
